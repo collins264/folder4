@@ -1,0 +1,103 @@
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.profile-card{
+    width: 40%;
+    background-color: #5d05cf;
+    padding: 20px;
+    border-radius:20px 0 0 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.score-circle{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    background-color: #442270;
+    text-align: center;
+    
+    
+}
+.score-value{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 36px;
+    color: white;
+
+}
+.score-max{
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translate(-50%);
+    font-size: 14px;
+    color: rgb(159, 190, 190);
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.profile-card h5{
+    color: white;
+}
+.profile-card h2{
+    color: white;
+}
+.profile-card p{
+    color: rgb(153, 138, 138);
+}
+.summary-report{
+    width: 40%;
+    background-color: rgb(236, 233, 228);
+    padding: 20px;
+    border-radius: 0 20px 20px 0;
+}
+.summary-item{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.weather-label{
+    font-weight: bold;
+}
+.reaction{
+ color: deeppink;
+}
+.memory{
+    color: #5d05cf;
+}
+.verbal{
+    color: aqua;
+}
+.visual{
+    color: chocolate;
+}
+.summary-report h5{
+    color: #2c2831;
+}
+button{
+    width: 90%;
+    padding: 5px;
+    background-color: #350672;
+    color: aliceblue;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: aqua;
+}
+.weather-value{
+    font-size: 18px;
+    margin-left: 20px;
+}
+
