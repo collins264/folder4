@@ -5,7 +5,7 @@
 }
 .profile-card{
     width: 40%;
-    background-color: #5d05cf;
+    background: linear-gradient( to bottom, #007, #032);
     padding: 20px;
     border-radius:20px 0 0 20px;
     text-align: center;
@@ -61,7 +61,7 @@ body{
     width: 40%;
     background-color: rgb(236, 233, 228);
     padding: 20px;
-    border-radius: 0 20px 20px 0;
+    border-radius:  0 20px 20px 0;
 }
 .summary-item{
     display: flex;
